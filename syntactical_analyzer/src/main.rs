@@ -1,6 +1,6 @@
 use std::process;
 
-use q2_lib::{
+use syntactical_analyzer_lib::{
     Parse,
     ParseBuffer,
     ParseDisplay,

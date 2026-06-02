@@ -1,15 +1,15 @@
 [package]
-name = "Q2"
+name = "syntactical_analyzer"
 version = "0.1.0"
 edition = "2021"
 
 [dependencies]
-Q1 = { path = "../lexical_analyzer" }
+lexical_analyzer = { path = "../lexical_analyzer" }
 
 [lib]
-name = "q2_lib"
+name = "syntactical_analyzer_lib"
 path = "src/lib.rs"
 
 [[bin]]
-name = "Q2"
+name = "syntactical_analyzer"
 path = "src/main.rs"

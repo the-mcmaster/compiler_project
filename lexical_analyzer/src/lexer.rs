@@ -1,7 +1,5 @@
 use crate::error_codes::LEXICAL_ERROR;
 
-/// The cream-of-the-crop (it always rises to the top) of this
-/// assignment: the Token enum.
 /// This token "tags" a lexeme for the syntactical analysis as `(Token, String)`
 #[derive(Clone, Copy, Debug)]
 pub enum Token {
@@ -64,9 +62,9 @@ pub enum Symbol {
 }
 
 /// A determinant for a grouping of a character.
-/// 
+///
 /// The four categories are
-/// 
+///
 /// - `Letter` (all alphabetical ascii [a-zA-Z])
 /// - `Digit` (all digital ascii [0-9])
 /// - `Symbol` (all expected symbols [+-*/=;(){}_,.])
@@ -143,12 +141,12 @@ pub enum Type {
 #[derive(Clone, Copy, Debug)]
 pub enum Literal {
     /// An `int` literal
-    /// 
+    ///
     /// This is anything that is just a solid stream of digits.
     Int,
-    
+
     /// A `float literal`
-    /// 
+    ///
     /// A solid stream of digits, with a period somewhere inbetween.
     Float,
 }
